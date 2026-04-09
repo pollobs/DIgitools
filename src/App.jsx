@@ -1,6 +1,7 @@
 import './App.css'
 import Navbar from './ui/Navbar.jsx'
 import Hero from './ui/Hero.jsx'
+import Stats from './ui/Stats.jsx'
 
 function App() {
 
@@ -9,6 +10,7 @@ function App() {
     <>
       <Navbar></Navbar>
       <Hero></Hero>
+      <Stats></Stats>
 
     </>
   )
