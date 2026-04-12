@@ -6,6 +6,8 @@ const Card = ({ product, cartItems, setCartItems}) => {
 
     const isAdded = cartItems.some(item => item.id === product.id);
 
+    const badge = product.badge;
+
     function handleAddToCart() {
         setCartItems([...cartItems, product]);
         toast.success('Product added to cart!');
@@ -17,6 +19,10 @@ const Card = ({ product, cartItems, setCartItems}) => {
         >
             <img src={product.icon} alt={product.title} />
 
+            <div className={`${badge === 'Best Seller' ? 'bg-[#FEF3C6] text-[#BB4D00]' :
+                badge === 'Popular' ? 'bg-[#E1E7FF] text-[#4F39F6]' : 'bg-[#DBFCE7] text-[#0A883E]'} px-3 py-1.5 rounded-full text-[14px] font-medium absolute top-2.5 right-2.5`}>
+                {product.badge}
+            </div>
 
             <h3 className="text-[24px] font-bold text-[#101727]">
                 {product.title}
