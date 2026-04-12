@@ -1,10 +1,12 @@
 import React from 'react';
+ import { ToastContainer, toast } from 'react-toastify';
 
 const CartItems = ({ cartItems, setCartItems }) => {
 
     const removeItem = (id) => {
         const updatedCart = cartItems.filter(item => item.id !== id);
         setCartItems(updatedCart);
+        toast.warn('Product removed from cart!');
     };
 
     const total = cartItems.reduce((sum, item) => sum + item.price, 0);
@@ -12,6 +14,7 @@ const CartItems = ({ cartItems, setCartItems }) => {
     function handleCheckout() {
         const updatedCart = [];
         setCartItems(updatedCart);
+        toast.success('Checkout successful!');
     }
 
     return (
@@ -63,7 +66,7 @@ const CartItems = ({ cartItems, setCartItems }) => {
                 <p className='text-xl text-[#627382]'>Your Cart Is Empty</p>
             </div>)}
 
-           
+           <ToastContainer></ToastContainer>
         </div>
     );
 };

@@ -1,5 +1,6 @@
 import React from 'react';
 import { CheckIcon } from 'lucide-react';
+ import { ToastContainer, toast } from 'react-toastify';
 
 const Card = ({ product, cartItems, setCartItems}) => {
 
@@ -7,6 +8,7 @@ const Card = ({ product, cartItems, setCartItems}) => {
 
     function handleAddToCart() {
         setCartItems([...cartItems, product]);
+        toast.success('Product added to cart!');
     }
 
     return (
@@ -52,8 +54,9 @@ const Card = ({ product, cartItems, setCartItems}) => {
             >
                 {isAdded ? 'Added to Cart' : 'Buy Now'}
             </button>
-
+ <ToastContainer></ToastContainer>
         </div>
+       
 
     );
 };
