@@ -147,7 +147,7 @@ const Footer = () => {
                 </div>
 
 
-                <div className="mt-10 md:mt-15 lg:mt-30 pt-8 border-t border-[#E5E7EB]  w-full">
+                <div className="mt-10 md:mt-15 lg:mt-30 pt-8 border-t border-white/20  w-full">
                     <div className="flex flex-col gap-6 text-base text-white/50 md:flex-row md:items-center md:justify-between">
                         <p>© 2026 Digitools. All rights reserved.</p>
 
